@@ -1,7 +1,7 @@
 # Hi, I'm Trisha 👋
 - 🎓 CSE Student
 - 💻 Learning DSA 
-- 📊 Learning Data Analytics
+- 📊 Learning Data Science,AI,ML
 - 🌱 Currently learning: Arrays, Python, C++
 <!--
 **TrishaM77/TrishaM77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
